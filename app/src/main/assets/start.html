@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+ body{margin:0;padding:24px;font-family:sans-serif;background:#18213a;color:#e6eeff}
+ h1{margin:0 0 16px;font-size:30px;font-weight:600}
+ .row{display:flex;gap:16px}
+ button,a{flex:1;border:0;border-radius:20px;padding:34px 8px;font-size:24px;text-align:center;
+   text-decoration:none;background:#2a3656;color:#e6eeff}
+ button:active,a:active{background:#ffb454;color:#18213a}
+ p{font-size:20px;padding:18px;margin:12px 0 0;background:#222d4a;border-radius:14px}
+</style></head><body>
+<h1>Pinch a button to click it</h1>
+<div class="row">
+ <button onclick="this.textContent='Clicked '+(++n)">Click me</button>
+ <a href="https://www.google.com">Google</a>
+ <a href="https://m.youtube.com">YouTube</a>
+</div>
+<div id="list"></div>
+<script>
+ var n=0;
+ for(var i=1;i<=12;i++){var p=document.createElement('p');
+  p.textContent='Pinch and drag to scroll, row '+i;document.getElementById('list').appendChild(p);}
+</script>
+</body></html>
